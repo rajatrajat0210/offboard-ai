@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets and environment configuration
+.env
+.env.*
+
+# Keep the safe configuration template
+!.env.example
+
+# Databases and vector storage
+*.db
+*.sqlite
+*.sqlite3
+chroma_db/
+
+# Local documents
+data/uploads/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
